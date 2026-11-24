@@ -1,0 +1,1 @@
+Public wiki baseline for defensive scanner acceptance. This page contains no credential samples.
